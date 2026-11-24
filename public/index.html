@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en" class="no-js">
 <head>
@@ -43,6 +44,181 @@
     ]
   }
   </script>
+
+  <!-- UNDER CONSTRUCTION STYLES -->
+  <style>
+    .sp-construction,
+    .sp-construction * {
+      box-sizing: border-box;
+    }
+
+    .sp-construction {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      background: linear-gradient(125deg, #202C73 0%, #2B3990 60%, #394AA5 100%);
+      color: #FFFFFF;
+      padding: 48px 0;
+      border-bottom: 1px solid rgba(255,255,255,.15);
+    }
+
+    .sp-construction::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 42px 42px;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .sp-construction-inner {
+      width: min(1180px, calc(100% - 48px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .sp-construction-copy {
+      min-width: 0;
+    }
+
+    .sp-construction-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #D6DCDB;
+      font-family: Manrope, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    .sp-construction-dot {
+      width: 9px;
+      height: 9px;
+      flex: 0 0 9px;
+      background: #D6DCDB;
+      border-radius: 50%;
+      box-shadow: 0 0 0 5px rgba(214,220,219,.12);
+    }
+
+    .sp-construction h2 {
+      margin: 20px 0 14px;
+      color: #FFFFFF;
+      font-family: Archivo, Arial, sans-serif;
+      font-size: clamp(30px, 4.1vw, 56px);
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: -1.6px;
+      overflow-wrap: break-word;
+    }
+
+    .sp-construction-subtitle {
+      margin: 0 0 16px;
+      color: #D6DCDB;
+      font-family: Manrope, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      line-height: 1.6;
+    }
+
+    .sp-construction-description {
+      max-width: 500px;
+      margin: 0;
+      color: #E7EAF5;
+      font-family: Manrope, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .sp-construction-visual {
+      min-width: 0;
+      width: 100%;
+      background: #F1F3F2;
+      padding: 12px;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 14px;
+      box-shadow: 0 16px 40px rgba(10,18,60,.22);
+    }
+
+    .sp-construction-visual svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 760px) {
+      .sp-construction {
+        padding: 32px 0;
+      }
+
+      .sp-construction-inner {
+        width: min(520px, calc(100% - 36px));
+        grid-template-columns: 1fr;
+        gap: 25px;
+        text-align: center;
+      }
+
+      .sp-construction-label {
+        justify-content: center;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+      }
+
+      .sp-construction h2 {
+        font-size: clamp(26px, 7.5vw, 40px);
+        letter-spacing: -1px;
+        margin: 17px 0 12px;
+      }
+
+      .sp-construction-subtitle {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+      }
+
+      .sp-construction-description {
+        margin: 0 auto;
+        font-size: 13px;
+      }
+
+      .sp-construction-visual {
+        max-width: 440px;
+        margin: 0 auto;
+        padding: 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .sp-construction-copy {
+        animation: sp-construction-enter .65s ease both;
+      }
+
+      .sp-construction-visual {
+        animation: sp-construction-enter .8s ease both;
+      }
+
+      @keyframes sp-construction-enter {
+        from {
+          opacity: 0;
+          transform: translateY(12px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    }
+  </style>
+  <!-- END UNDER CONSTRUCTION STYLES -->
+
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -75,6 +251,154 @@
       </nav>
     </div>
   </header>
+
+  <!-- SHAYNA PLAST - UNDER CONSTRUCTION -->
+  <section class="sp-construction" aria-labelledby="sp-construction-title">
+    <div class="sp-construction-inner">
+
+      <div class="sp-construction-copy">
+        <span class="sp-construction-label">
+          <span class="sp-construction-dot" aria-hidden="true"></span>
+          Website Development
+        </span>
+
+        <h2 id="sp-construction-title">UNDER CONSTRUCTION</h2>
+
+        <p class="sp-construction-subtitle">
+          SOMETHING NEW IS COMING
+        </p>
+
+        <p class="sp-construction-description">
+          We are currently building and improving our official website.
+          Stay connected with Shayna Plast.
+        </p>
+      </div>
+
+      <div class="sp-construction-visual">
+        <svg viewBox="0 0 560 320"
+             xmlns="http://www.w3.org/2000/svg"
+             role="img"
+             aria-label="Corporate architectural illustration of a building under construction">
+
+          <defs>
+            <pattern id="sp-blueprint-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M24 0H0V24" fill="none" stroke="#2B3990" stroke-opacity=".08"/>
+            </pattern>
+            <linearGradient id="sp-building-gradient" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#D6DCDB"/>
+            </linearGradient>
+          </defs>
+
+          <rect width="560" height="320" rx="10" fill="#F1F3F2"/>
+          <rect width="560" height="320" rx="10" fill="url(#sp-blueprint-grid)"/>
+
+          <circle cx="350" cy="155" r="118" fill="#E3E7E9"/>
+          <circle cx="350" cy="155" r="132" fill="none" stroke="#2B3990" stroke-opacity=".12" stroke-dasharray="4 8"/>
+
+          <!-- Background architecture -->
+          <g fill="#D6DCDB" stroke="#A8B1C6" stroke-width="1.4">
+            <path d="M45 268V173H104V268Z"/>
+            <path d="M445 268V150H509V268Z"/>
+            <path d="M470 150V128H489V150Z"/>
+          </g>
+
+          <!-- Main building -->
+          <path d="M205 268V124L300 77L395 124V268Z"
+                fill="url(#sp-building-gradient)"
+                stroke="#2B3990"
+                stroke-width="3"
+                stroke-linejoin="round"/>
+
+          <path d="M300 77V268L395 268V124Z"
+                fill="#C4CDD9"
+                stroke="#2B3990"
+                stroke-width="2"/>
+
+          <path d="M205 124H395M205 173H395M205 220H395"
+                stroke="#2B3990"
+                stroke-width="1.5"
+                fill="none"/>
+
+          <g fill="#FFFFFF" stroke="#2B3990" stroke-width="1.6">
+            <rect x="220" y="136" width="28" height="25"/>
+            <rect x="260" y="136" width="28" height="25"/>
+            <rect x="220" y="185" width="28" height="25"/>
+            <rect x="260" y="185" width="28" height="25"/>
+            <rect x="220" y="232" width="28" height="25"/>
+            <rect x="260" y="232" width="28" height="25"/>
+          </g>
+
+          <g fill="#91A0C7" stroke="#2B3990" stroke-width="1.6">
+            <rect x="312" y="136" width="28" height="25"/>
+            <rect x="352" y="136" width="28" height="25"/>
+            <rect x="312" y="185" width="28" height="25"/>
+            <rect x="352" y="185" width="28" height="25"/>
+            <rect x="312" y="232" width="28" height="25"/>
+            <rect x="352" y="232" width="28" height="25"/>
+          </g>
+
+          <!-- Construction crane -->
+          <g fill="none"
+             stroke="#2B3990"
+             stroke-width="4"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <path d="M116 268V39H451"/>
+            <path d="M116 39L150 67H451"/>
+            <path d="M150 67V268"/>
+            <path d="M116 67L150 39"/>
+            <path d="M116 82L150 116L116 150L150 184L116 218L150 252"/>
+            <path d="M150 82L116 116L150 150L116 184L150 218L116 252"/>
+
+            <path d="M150 39L184 67L218 39L252 67L286 39L320 67L354 39L388 67L422 39L451 67"/>
+
+            <path d="M414 67V113" stroke-width="2.5"/>
+            <path d="M414 113V123Q414 134 425 134" stroke-width="2.5"/>
+          </g>
+
+          <rect x="100" y="257" width="66" height="11" rx="2" fill="#2B3990"/>
+          <rect x="84" y="39" width="32" height="25" rx="3" fill="#2B3990"/>
+
+          <!-- Suspended construction material -->
+          <g stroke="#2B3990" stroke-width="1.8">
+            <path d="M425 134L407 153M425 134L443 153" fill="none"/>
+            <rect x="402" y="153" width="46" height="20" rx="2" fill="#A9B5D6"/>
+          </g>
+
+          <!-- Ground -->
+          <path d="M28 268H532" stroke="#2B3990" stroke-width="2.5" stroke-linecap="round"/>
+
+          <!-- Construction materials -->
+          <g fill="#2B3990">
+            <rect x="54" y="250" width="28" height="18" rx="2"/>
+            <rect x="465" y="248" width="36" height="20" rx="2"/>
+            <rect x="472" y="235" width="22" height="13" rx="2"/>
+          </g>
+
+          <!-- Technical details -->
+          <g stroke="#2B3990" stroke-width="1" opacity=".35" fill="none">
+            <path d="M190 124V268M184 124H196M184 268H196"/>
+            <path d="M205 284H395M205 279V289M395 279V289"/>
+          </g>
+
+          <text x="280" y="306"
+                text-anchor="middle"
+                fill="#2B3990"
+                font-family="Arial, sans-serif"
+                font-size="10"
+                font-weight="600"
+                letter-spacing="3">
+            BUILDING THE FUTURE
+          </text>
+
+        </svg>
+      </div>
+
+    </div>
+  </section>
+  <!-- END UNDER CONSTRUCTION -->
 
   <main id="main">
     <!-- HERO -->
@@ -276,7 +600,7 @@
 
           <a class="contact-row reveal" style="--d: 2" href="https://wa.me/989111111731" target="_blank" rel="noopener noreferrer">
             <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 20l1.2-3.9A8.5 8.5 0 1 1 8 19.1L4 20Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.2 8.4c.2-.4.5-.4.8-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.6 1.1 1.5 2 2.6 2.6l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3 0 .6-.4.8-.6.4-1.4.6-2.2.4a7.4 7.4 0 0 1-4.9-4.9c-.2-.8 0-1.6.4-2.2Z" fill="currentColor"/></svg>
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 20l1.2-3.9A8.5 8.5 0 1 1 8 19.1L4 20Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.2 8.4c.2-.4.5-.4.8-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.6 1.1 1.5 2.6 2.6 3.4l.6-.5c.2-.2.4-.3.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.4.8-.6.4-2.2.4-4.9-1.6-2.7-2-4-4.4-3.5-5.6.1-.2.2-.4.3-.5Z" fill="currentColor"/></svg>
             </span>
             <span class="contact-text">
               <span class="contact-label">WhatsApp</span>
